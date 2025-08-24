@@ -1,0 +1,96 @@
+:root{
+  --rose-50:#fff1f3;
+  --rose-100:#ffe4e6;
+  --rose-200:#fecdd3;
+  --rose-300:#fda4af;
+  --rose-400:#fb7185;
+  --rose-500:#f43f5e;
+  --brand:#f7c9d4;
+}
+
+body{ 
+  background:#fff; 
+  color:#212529; 
+}
+
+.navbar-pink{
+  background: linear-gradient(0deg, var(--brand), var(--brand));
+}
+
+.hero{
+  background:#f7e6ea66;
+}
+.hero h1{
+  font-weight:800;
+  letter-spacing:.5px;
+}
+.hero p.lead{
+  color:#d6336c;
+  font-weight:600;
+}
+
+/* Card tweaks */
+.product-card img{
+  height: 320px;
+  object-fit: cover;
+}
+.product-card{
+  border: none;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+.product-card .card-body h5{
+  font-weight:700;
+}
+.rating .bi{
+  font-size: 1rem;
+  margin-right: .1rem;
+  color:#ff7b00;
+}
+
+/* Footer */
+.footer{
+  background:#f7e6ea66;
+}
+.footer h5{
+  font-weight:700;
+}
+.footer a{ 
+  text-decoration:none; 
+  color:#212529; 
+}
+.footer a:hover{ 
+  text-decoration:underline; 
+}
+.small-thumb{
+  width: 140px;
+  border-radius:.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+.product-title-link{
+  color: #111 !important;
+  text-decoration: none;
+}
+.product-title-link:hover{
+  color: #FFC0CB !important;      
+  cursor: pointer;
+}
+
+.detail-aside .box, .box{
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: .75rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+  padding: 1rem;
+  background: #fff;
+}
+.price-box{ 
+  font-size: 1.25rem; 
+  font-weight: 700; 
+}
+
+.product-detail-img{
+  width:420px;
+  height:520px;
+  object-fit: contain;
+  display: block;
+}
